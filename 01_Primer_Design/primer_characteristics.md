@@ -23,4 +23,4 @@ Expected amplicon size: 809 bp
 
 ## Notes
 
-Primer characteristics are reported from the original MSc thesis records.
+Primer characteristics are documented based on the available experimental records.
