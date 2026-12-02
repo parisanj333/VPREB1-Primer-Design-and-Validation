@@ -3,20 +3,23 @@
 
 **Ngene | Molecular Genetics & Bioinformatics**
 
+---
+
 ## Project Overview
 
-This project presents a molecular genetics workflow focused on the VPREB1 gene, including primer design, PCR amplification, agarose gel electrophoresis, and Sanger sequencing.
+This project presents a molecular genetics workflow focused on the design and experimental evaluation of PCR primers targeting the human **VPREB1** gene.
+
+The workflow integrates primer design, PCR amplification, agarose gel electrophoresis, Sanger sequencing, and bioinformatics analysis.
 
 ## Project Objectives
 
-- Design and characterize gene-specific primers.
-- Evaluate primer properties.
-- Document PCR amplification.
-- Present agarose gel electrophoresis results.
-- Document Sanger sequencing results.
-- Explore bioinformatics approaches for sequence analysis.
+- Design gene-specific PCR primers targeting VPREB1.
+- Evaluate primer characteristics and expected amplicon sizes.
+- Document PCR amplification and experimental evaluation.
+- Examine Sanger sequencing results.
+- Establish a reference-based sequence analysis workflow.
 
-## Project Workflow
+## Experimental Workflow
 
 1. Primer Design
 2. PCR Amplification
@@ -26,32 +29,58 @@ This project presents a molecular genetics workflow focused on the VPREB1 gene, 
 
 ## Primer Design
 
-Two primer pairs were designed for VPREB1.
+Two primer pairs were designed for the VPREB1 gene.
 
-| Primer Pair | Expected Amplicon |
+| Primer Pair | Expected Amplicon Size |
 |---|---:|
 | Pair 1 | 307 bp |
 | Pair 2 | 809 bp |
 
-## Experimental Validation
+Primer sequences and characteristics are provided in the `01_Primer_Design/` directory.
 
-PCR amplification and electrophoretic analysis were performed to evaluate the expected products.
+## Experimental Evaluation
 
-Sanger sequencing was used for sequence-level analysis.
+PCR amplification was evaluated using agarose gel electrophoresis.
+
+Sanger sequencing was performed for sequence-level evaluation of the PCR products.
+
+Relevant experimental documentation and images are organized in their corresponding directories.
 
 ## Bioinformatics Analysis
 
-Sequence analysis and reference comparison are included as part of the computational workflow.
+The computational workflow includes:
+
+- Reference sequence retrieval
+- Sequence quality assessment
+- Nucleotide sequence alignment
+- Comparison with the reference VPREB1 sequence
+- Evaluation of potential sequence variations
+
+Computational findings will be documented as the analysis progresses.
 
 ## Repository Structure
 
-- `01_Primer_Design`
-- `02_PCR_Protocol`
-- `03_Gel_Electrophoresis`
-- `04_Sanger_Sequencing`
-- `05_Bioinformatics_Analysis`
-- `06_Results`
+| Directory | Description |
+|---|---|
+| `01_Primer_Design/` | Primer sequences and characteristics |
+| `02_PCR_Protocol/` | PCR amplification protocol |
+| `03_Gel_Electrophoresis/` | Gel electrophoresis results and images |
+| `04_Sanger_Sequencing/` | Sanger sequencing documentation |
+| `05_Bioinformatics_Analysis/` | Computational sequence analysis |
+| `06_Results/` | Summary of project findings |
 
-## Project
+## Tools and Resources
 
-Developed and documented as part of the Ngene molecular genetics portfolio.
+- NCBI Primer-BLAST
+- NCBI Nucleotide Database
+- NCBI BLAST
+- Sequence alignment tools
+
+## Project Identity
+
+**Ngene**  
+Molecular Genetics | Molecular Diagnostics | Bioinformatics
+
+---
+
+*An independent molecular genetics portfolio project.*
